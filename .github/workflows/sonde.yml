@@ -1,0 +1,7 @@
+name: Sonde
+on: workflow_dispatch
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
